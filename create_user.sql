@@ -1,0 +1,3 @@
+CREATE USER IF NOT EXISTS 'quizuser'@'localhost' IDENTIFIED BY '12345678';
+GRANT ALL PRIVILEGES ON quizdb.* TO 'quizuser'@'localhost';
+FLUSH PRIVILEGES;
